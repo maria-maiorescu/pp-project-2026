@@ -1,0 +1,6 @@
+{
+    "cSpell.words": [
+        "Maiorescu"
+    ],
+    "C_Cpp.clang_format_style": "{ BasedOnStyle: LLVM, BreakBeforeBraces: Attach }"
+}
